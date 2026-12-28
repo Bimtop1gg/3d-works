@@ -18,7 +18,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="./01-fpv-drone/README_UA.md">
-        <img src="./01-fpv-drone/images/Render_Beauty.png" alt="FPV Дрон" width="100%"/>
+        <img src="./assets/thumbs/01-fpv-drone.jpg" alt="FPV Дрон" width="100%"/>
       </a>
       <br/>
       <strong><a href="./01-fpv-drone/README_UA.md">01. FPV-дрон</a></strong><br/>
@@ -26,7 +26,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="./05-st-andrews-church-kyiv/README_UA.md">
-        <img src="./05-st-andrews-church-kyiv/images/portfolio_01_usercam_1080x1920_2048spp.png" alt="Андріївська церква, Київ" width="58%"/>
+        <img src="./assets/thumbs/05-st-andrews-church.jpg" alt="Андріївська церква, Київ" width="100%"/>
       </a>
       <br/>
       <strong><a href="./05-st-andrews-church-kyiv/README_UA.md">05. Андріївська церква, Київ</a></strong><br/>
@@ -36,7 +36,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="./04-peter-kaiser-platz/README_UA.md#2-будинок-уряду-regierungsgebäude">
-        <img src="./04-peter-kaiser-platz/images/02-regierung/FINAL_01_AfterRain_GoldenStorm.png" alt="Будинок уряду (Regierungsgebäude), Вадуц" width="100%"/>
+        <img src="./assets/thumbs/04-regierung.jpg" alt="Будинок уряду (Regierungsgebäude), Вадуц" width="100%"/>
       </a>
       <br/>
       <strong><a href="./04-peter-kaiser-platz/README_UA.md#2-будинок-уряду-regierungsgebäude">Будинок уряду (Regierungsgebäude)</a></strong><br/>
@@ -44,7 +44,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="./04-peter-kaiser-platz/README_UA.md">
-        <img src="./04-peter-kaiser-platz/images/03-platz/10.png" alt="Петер-Кайзер-Платц, Вадуц" width="100%"/>
+        <img src="./assets/thumbs/04-peter-kaiser-platz.jpg" alt="Петер-Кайзер-Платц, Вадуц" width="100%"/>
       </a>
       <br/>
       <strong><a href="./04-peter-kaiser-platz/README_UA.md">04. Петер-Кайзер-Платц, Вадуц</a></strong><br/>
@@ -54,7 +54,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="./07-mirage-2000/README_UA.md">
-        <img src="./07-mirage-2000/images/03_Top_Delta_Bank_2K.png" alt="Mirage 2000" width="100%"/>
+        <img src="./assets/thumbs/07-mirage-2000.jpg" alt="Mirage 2000" width="100%"/>
       </a>
       <br/>
       <strong><a href="./07-mirage-2000/README_UA.md">07. Dassault Mirage 2000</a></strong><br/>
@@ -62,7 +62,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="./06-f16/README_UA.md">
-        <img src="./06-f16/images/1.png" alt="F-16 Fighting Falcon" width="100%"/>
+        <img src="./assets/thumbs/06-f16.jpg" alt="F-16 Fighting Falcon" width="100%"/>
       </a>
       <br/>
       <strong><a href="./06-f16/README_UA.md">06. F-16 Fighting Falcon</a></strong><br/>
@@ -72,7 +72,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="./03-st-florian-vaduz/README_UA.md">
-        <img src="./03-st-florian-vaduz/images/01_Hero_Golden_SW_Postcard.png" alt="Собор Святого Флоріна, Вадуц" width="65%"/>
+        <img src="./assets/thumbs/03-st-florian-vaduz.jpg" alt="Собор Святого Флоріна, Вадуц" width="100%"/>
       </a>
       <br/>
       <strong><a href="./03-st-florian-vaduz/README_UA.md">03. Собор Святого Флоріна, Вадуц</a></strong><br/>
@@ -80,7 +80,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="./02-neogothic-street/README_UA.md">
-        <img src="./02-neogothic-street/images/Rivne4_OvercastMorning_4K_Final.png" alt="Неоготична вулиця" width="75%"/>
+        <img src="./assets/thumbs/02-neogothic-street.jpg" alt="Неоготична вулиця" width="100%"/>
       </a>
       <br/>
       <strong><a href="./02-neogothic-street/README_UA.md">02. Неоготична вулиця</a></strong><br/>
