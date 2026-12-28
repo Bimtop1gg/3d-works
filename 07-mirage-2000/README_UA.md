@@ -4,19 +4,19 @@
 
 Високодеталізована 3D-модель винищувача **Dassault Mirage 2000** із трикутним крилом у лівреї **Повітряних Сил ЗСУ**: Тризуб на кілі, синьо-жовті підвісні баки, ракетне озброєння, деталізована кабіна з пілотом та індикатором HUD, а також форсажне сопло. Усі рендери виконано у роздільній здатності **2K**.
 
-![Mirage 2000 — Набір висоти на форсажі](./images/01_Hero_Climb_Afterburner_2K.png)
+![Mirage 2000 — Віраж дельта-крила](./images/03_Top_Delta_Bank_2K.png)
 
 ## Галерея в польоті (2K)
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="./images/02_Rear_Afterburner_Thunder_2K.png" alt="Вигляд ззаду на форсажі" width="100%"/>
-      <br/><sub>Вигляд ззаду на форсажі</sub>
+      <img src="./images/01_Hero_Climb_Afterburner_2K.png" alt="Набір висоти на форсажі" width="100%"/>
+      <br/><sub>Набір висоти на форсажі</sub>
     </td>
     <td width="50%" align="center">
-      <img src="./images/03_Top_Delta_Bank_2K.png" alt="Віраж — вигляд зверху" width="100%"/>
-      <br/><sub>Віраж дельта-крила (вигляд зверху)</sub>
+      <img src="./images/02_Rear_Afterburner_Thunder_2K.png" alt="Вигляд ззаду на форсажі" width="100%"/>
+      <br/><sub>Вигляд ззаду на форсажі</sub>
     </td>
   </tr>
   <tr>

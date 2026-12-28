@@ -4,19 +4,19 @@
 
 High-detail 3D model of the **Dassault Mirage 2000** delta-wing fighter in **Ukrainian Air Force** livery, featuring the tail Tryzub emblem, blue-and-yellow external fuel tanks, air-to-air missiles, detailed cockpit with pilot and glowing HUD, and afterburner exhaust nozzle. All renders are presented in **2K resolution**.
 
-![Mirage 2000 — Hero Climb with Afterburner](./images/01_Hero_Climb_Afterburner_2K.png)
+![Mirage 2000 — Top Delta-Wing Bank](./images/03_Top_Delta_Bank_2K.png)
 
 ## Flight Gallery (2K)
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="./images/02_Rear_Afterburner_Thunder_2K.png" alt="Rear Afterburner Thunder" width="100%"/>
-      <br/><sub>Rear Afterburner View</sub>
+      <img src="./images/01_Hero_Climb_Afterburner_2K.png" alt="Climb with Afterburner" width="100%"/>
+      <br/><sub>Afterburner Climb</sub>
     </td>
     <td width="50%" align="center">
-      <img src="./images/03_Top_Delta_Bank_2K.png" alt="Top Delta Wing Bank" width="100%"/>
-      <br/><sub>Top Delta-Wing Bank</sub>
+      <img src="./images/02_Rear_Afterburner_Thunder_2K.png" alt="Rear Afterburner Thunder" width="100%"/>
+      <br/><sub>Rear Afterburner View</sub>
     </td>
   </tr>
   <tr>
