@@ -10,7 +10,7 @@
 
 ## Анімація обльоту 360°
 
-- 🎬 **[Переглянути відео обльоту 360° (MP4, 10 сек)](./images/Andriivska_Tserkva_360_Flyaround_10s.mp4)**
+- 🎬 **[Переглянути відео обльоту 360° (1080p HQ, MP4, 10 сек)](./images/Andriivska_Tserkva_360_Flyaround_10s_1080p_HQ.mp4)**
 
 ## Галерея
 

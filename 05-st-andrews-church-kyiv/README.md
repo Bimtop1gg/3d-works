@@ -10,7 +10,7 @@ High-detail 3D architectural reconstruction of **St. Andrew's Church (Андрі
 
 ## 360° Flyaround Animation
 
-- 🎬 **[Watch 360° Flyaround Video (MP4, 10s)](./images/Andriivska_Tserkva_360_Flyaround_10s.mp4)**
+- 🎬 **[Watch 360° Flyaround Video (1080p HQ, MP4, 10s)](./images/Andriivska_Tserkva_360_Flyaround_10s_1080p_HQ.mp4)**
 
 ## Gallery
 
